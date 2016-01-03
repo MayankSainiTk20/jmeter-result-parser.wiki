@@ -23,5 +23,15 @@ Shows the detailed result of each and every sample in tabular format along with 
 Make a web archive(war) file of this project and host it in any Servlet container and access the ur of your project.If you are hosting it for your web project make sure you are providing the file name as parameter from your index page.
 
 
-Example Output
+## Example Output
 
+### Index Page
+![Screenshot1.JPG](https://github.com/MayankSainiTk20/jmeter-result-parser/blob/master/Screenshot1.JPG)
+
+
+### Aggregate Results
+![Screenshot2.JPG](https://github.com/MayankSainiTk20/jmeter-result-parser/blob/master/Screenshot2.JPG)
+
+
+### Step Wise Detailed Report 
+![Screenshot3.JPG](https://github.com/MayankSainiTk20/jmeter-result-parser/blob/master/Screenshot3.JPG)
