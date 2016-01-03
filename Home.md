@@ -8,7 +8,7 @@ This plugin will help you to view your Load Test Results on a Web Page. This plu
 and display the aggreagte result it in an HTML table.Along with this, the plugin will show up Success VS Error Count graph and response time graph of each and every Test Step as well as detailed report of each and every Test of your Test Script.
 
 ## Usage
-Can be used in combination with the Jenkins or any other Web Tool which can initiate the load test from Web UI.
+Store the JMeter results on a Web Server and view the results on a Web Browser.
 
 ## Features
 
